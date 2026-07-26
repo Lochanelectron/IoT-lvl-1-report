@@ -107,6 +107,8 @@ Button debouncing is implemented by introducing a small delay after each button 
 - Reset the game.
 - Return to Step 2.
 
+https://github.com/user-attachments/assets/6f45e569-20aa-4bfb-8a16-f43f54656c7a
+
 ## Task 2
 <img width="500" height="270" alt="image" src="https://github.com/user-attachments/assets/232e4cdf-0591-4297-bbe3-138ff4fd6c59" />
 ​
@@ -132,6 +134,8 @@ A DC motor’s speed depends directly on the voltage applied to it. If you have 
 ​However, dropping voltage using standard components (like a resistor) drops efficiency because the excess energy is wasted as massive amounts of heat. PWM solves this by turning the power fully ON and fully OFF thousands of times per second.
 ​
 Instead of delivering a steady, lower voltage, PWM delivers rapid pulses of full voltage. The motor reacts to the average voltage over time because its internal mechanical inertia and electrical inductance smooth out the rapid spikes.
+
+https://github.com/user-attachments/assets/ded8be01-efe2-416c-b4af-2054c59e0538
 
 ## Task 3a
 
@@ -221,6 +225,8 @@ Disadvantages:
 
 After powering on, the ESP32 first established a Wi-Fi connection and then connected to the MQTT broker. Once connected, it subscribed to the designated topic and waited for incoming messages. Whenever the publisher transmitted a command, the broker immediately forwarded it to the ESP32. The callback function inside the program processed the received message, identified which LED the command referred to, and set the appropriate GPIO output HIGH or LOW. This enabled real-time wireless control of the LEDs through MQTT without requiring a direct connection between the publisher and the ESP32.
 
+https://github.com/user-attachments/assets/63e1f90c-9a7e-4966-8c60-9de84146c4d1
+
 ## Task 4
 - The master ESP32 initializes Wi-Fi and starts an HTTP web server.
 - A webpage containing a text input field is served to the user.
@@ -229,6 +235,8 @@ After powering on, the ESP32 first established a Wi-Fi connection and then conne
 - The slave receives the transmitted bytes through the I²C receive callback function.
 - The received message is stored and displayed on the SSD1306 OLED using the Adafruit SSD1306 library.
 - The OLED updates whenever a new message is received, replacing the previous text.
+
+https://github.com/user-attachments/assets/5efc3092-f3e3-45db-b116-1d37fd2a9060
 
 ## Task 5
 will be backk soon :)
@@ -248,6 +256,8 @@ x
 - Spaces → Longer pause between words.
 - The LED continues blinking until the entire message has been transmitted.
 
+https://github.com/user-attachments/assets/1c6b1375-ae7e-418a-83cb-41aa601b95a9
+
 ## Task 7
 could not configure SPO2 sensor T-T;
 
@@ -261,6 +271,8 @@ If the blood flow is sensed then the ambient light sensor will receive more ligh
 - Calculated the BPM from the time interval between successive beats.
 - Created a web dashboard that periodically fetched the latest BPM value from the ESP32.
 - Displayed the BPM both as a numerical value and as a continuously updating line graph.
+
+https://github.com/user-attachments/assets/af43f09c-463e-4e4e-bff6-53bf0aa8f4a2
 
 ## Task 8
 ### Core Problem
@@ -293,6 +305,8 @@ Public brokers offer no authentication. The mitigation used was a long, random,
 unique topic prefix — functionally like an unlisted URL, not real access control.
 Acceptable for a hobby build; not suitable for anything sensitive.
 
+https://github.com/user-attachments/assets/3ddbd775-dbaa-4975-8318-c9d495e5962c
+
 ## Task 9
 The IR flame sensor detects infrared radiation emitted by a flame. When a flame is detected, its digital output changes state, which is read by the ESP32. The ESP32 then establishes a secure internet connection and sends an HTTP request to the Twilio API. Twilio authenticates the request using the Account SID and Auth Token before sending an SMS alert to the specified recipient. To avoid repeated notifications, the program uses a flag that allows only one SMS to be sent until the flame is no longer detected.
 
@@ -301,6 +315,8 @@ The IR flame sensor detects infrared radiation emitted by a flame. When a flame 
 - Programmed the ESP32 to continuously monitor the flame sensor.
 - When a flame was detected, the ESP32 sent an HTTPS POST request to the Twilio REST API containing the sender number, recipient number, and alert message.
 - Twilio processed the request and delivered an SMS notification to the registered mobile number.
+
+https://github.com/user-attachments/assets/91d61a2a-43cd-4c19-a1be-206458f868d2
 
 
 
